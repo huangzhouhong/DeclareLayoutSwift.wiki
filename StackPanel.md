@@ -1,7 +1,7 @@
 ## 功能
 将子元素排成一行或一列
 ## 示例
-###1. 排一列
+### 1. 排一列
 ```swift
             StackPanel {
                 [Label(.text <- "Label1"),
