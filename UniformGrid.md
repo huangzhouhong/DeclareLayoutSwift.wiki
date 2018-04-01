@@ -3,14 +3,14 @@
 
 ## 示例
 ```swift
-            UniformGrid(columnCount: 3) {
-                [
-                    Label(.text <- "11111", .bgColor <- .red),
-                    Label(.text <- "22222222222222222222222222", .bgColor <- .green),
-                    Label(.text <- "33333333333333333333333333", .bgColor <- .blue),
-                    Label(.text <- "44444444444444444444444444", .bgColor <- .yellow)
-                ]
-            }
+UniformGrid(columnCount: 3) {
+    [
+        Label(.text <- "11111", .bgColor <- .red),
+        Label(.text <- "22222222222222222222222222", .bgColor <- .green),
+        Label(.text <- "33333333333333333333333333", .bgColor <- .blue),
+        Label(.text <- "44444444444444444444444444", .bgColor <- .yellow)
+    ]
+}
 ```
 ![UniformGrid示例](https://upload-images.jianshu.io/upload_images/6719795-1f2330af47669f3c.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
