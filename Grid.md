@@ -31,6 +31,7 @@
 
 * 第2列为Auto，即Label的文本宽度
 * 第1列占据剩下的所有空间
+* `.gridColumnIndex <- 1`将第2个`Label`放在第2列
 * rows示例与这个例子基本一样
 
 ### 3. 同时使用rows和columns
