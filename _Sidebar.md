@@ -5,3 +5,5 @@
   * [Grid](https://github.com/huangzhouhong/DeclareLayoutSwift/wiki/Grid)
   * [UniformGrid](https://github.com/huangzhouhong/DeclareLayoutSwift/wiki/UniformGrid)
 * 4.[ViewElement](https://github.com/huangzhouhong/DeclareLayoutSwift/wiki/ViewElement)
+* 5.事件
+  * [UIControlEvents](https://github.com/huangzhouhong/DeclareLayoutSwift/wiki/UIControlEvents)
